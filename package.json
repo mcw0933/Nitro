@@ -2,7 +2,7 @@
   "name": "app",
   "version": "0.0.1",
   "dependencies": {
-    "underscore": "1.4.4",
+    "underscore": "1.13.8",
     "serveup": "~0.0.5",
     "hem": "~0.2.9",
     "jqueryify": "~1.9.1",
